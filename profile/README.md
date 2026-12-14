@@ -1,18 +1,22 @@
 ![conscendo](https://raw.githubusercontent.com/Conscendo-Consulting/.github/main/profile/conscendo.svg)
 
-## Modernize the systems your business runs on
+**conscendo** is a technology consulting and engineering firm. We work alongside enterprise teams to build cloud platforms, modernize software and bring AI into everyday business processes.
 
-We work with enterprise teams to build secure Azure platforms, modernize applications and put AI to work where its impact can be measured.
+## What we build
 
-### How we approach a release
+| | Solution | Engineering work |
+|:--:|:--|:--|
+| <img src="https://raw.githubusercontent.com/Conscendo-Consulting/.github/main/profile/cloud-ai-platforms.svg" width="44" alt=""> | **Cloud & AI Platforms** | Design Azure environments, automate infrastructure with Terraform and deploy AI workloads. |
+| <img src="https://raw.githubusercontent.com/Conscendo-Consulting/.github/main/profile/application-innovation.svg" width="44" alt=""> | **Application Innovation** | Break large applications into independently deployable services and build APIs for customers and partners. |
+| <img src="https://raw.githubusercontent.com/Conscendo-Consulting/.github/main/profile/ai-business-solutions.svg" width="44" alt=""> | **AI Business Solutions** | Build agents that handle routine tasks and route decisions to people for review. |
+| <img src="https://raw.githubusercontent.com/Conscendo-Consulting/.github/main/profile/cloud-security.svg" width="44" alt=""> | **Cloud Security** | Control access to cloud resources, enforce policy through code and investigate security incidents. |
 
-Suppose a customer portal is moving to Azure while the system of record stays on site. We start with one customer request and trace it from sign-in to confirmation. That gives us a practical way to test the design.
+## How we engineer
 
-- **Cloud platforms.** Connect the portal to the existing system and test what happens when the connection slows down or fails.
-- **Security.** Verify who can read and change a record, then check that the audit trail reflects those actions.
-- **Application engineering.** Move one capability behind an API so the team can release it independently and roll it back safely.
-- **AI.** If a coding agent helps write the integration tests, measure the time through review and release alongside the defects that escape.
+<img src="https://raw.githubusercontent.com/Conscendo-Consulting/.github/main/profile/engineering.svg" width="620" alt="Azure, Terraform, APIs and CI/CD">
 
-Before switching traffic, we rehearse recovery with the people who will run the service.
+- **Make change reversible.** Ship in small increments and test recovery before the first production release.
+- **Build security into the platform.** Put access controls and policy checks in the infrastructure code so every environment inherits them.
+- **Leave teams in control.** Pair with the engineers who will operate the system and give them the tests, automation and runbooks to change it themselves.
 
 [Visit conscendo](https://conscendoconsulting.com) · [Connect on LinkedIn](https://www.linkedin.com/company/conscendo-consulting)
