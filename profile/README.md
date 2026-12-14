@@ -13,7 +13,7 @@
 
 ## How we engineer
 
-<img src="https://raw.githubusercontent.com/Conscendo-Consulting/.github/main/profile/engineering.svg" width="620" alt="Azure, Terraform, APIs and CI/CD">
+<img src="https://raw.githubusercontent.com/Conscendo-Consulting/.github/main/profile/engineering.svg?v=2" width="720" alt="Azure, Terraform, APIs and AI Agentic Engineering">
 
 - **Make change reversible.** Ship in small increments and test recovery before the first production release.
 - **Build security into the platform.** Put access controls and policy checks in the infrastructure code so every environment inherits them.
