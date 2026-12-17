@@ -1,4 +1,4 @@
-![conscendo](https://raw.githubusercontent.com/Conscendo-Consulting/.github/main/profile/conscendo.svg)
+![conscendo](https://raw.githubusercontent.com/Conscendo-Consulting/azure-enterprise-mcp/v0.2.1/docs/conscendo.png)
 
 **conscendo** is a technology consulting and engineering firm. We work alongside enterprise teams to build cloud platforms, modernize software and bring AI into everyday business processes.
 
